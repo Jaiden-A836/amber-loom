@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Amber Loom",
+    "slug": "amber-loom",
+    "genre": "utility",
+    "seed": 893802993,
+    "os_target": "linux",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "log_scanner",
+        "name": "Log Scanner",
+        "desc": "Parse files for ERROR and WARN lines"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "report_export",
+        "name": "JSON Report Exporter",
+        "desc": "Emit structured execution summaries"
+      },
+      "style": {
+        "slot": "style",
+        "id": "mono",
+        "name": "Monospace",
+        "desc": "Everything in a typewriter face",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "pad": "14px",
+          "radius": "4px",
+          "weight": "500"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "ice_console",
+        "name": "Ice Console",
+        "desc": "Cyan on midnight teal",
+        "extra": {
+          "accent": "#67E8F9",
+          "bg": "#0C1A24",
+          "danger": "#FDA4AF",
+          "text": "#DDF8FC"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 9,
+      "name_max": 63,
+      "notes_limit": 15,
+      "poll_ticks": 2,
+      "tone_shift": -4
+    },
+    "description": "Amber Loom is a small tool built in Rust for one job: Log Scanner. Results go through JSON Report Exporter, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "475e9173a295e81f09dbc65270452b5c8b705c198722ab10884e4c69b33bc49a",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "amber_loom/__init__.py",
+    "amber_loom/__main__.py",
+    "amber_loom/core.py",
+    "amber_loom/ui.py",
+    "tests/test_core.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amber Loom</title>
+<meta name="description" content="Amber Loom is a small tool built in Rust for one job: Log Scanner. Results go through JSON Report Exporter, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests.">
+<style>
+:root { color-scheme: light dark; --accent: #2563eb; }
+body { margin: 0; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; background: Canvas; color: CanvasText; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 18px 80px; }
+h1 { font-size: 2.2rem; margin: 0 0 .4em; }
+h2 { margin-top: 2em; padding-bottom: .2em; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+a { color: var(--accent); }
+code { font: .9em ui-monospace, Menlo, Consolas, monospace; background: color-mix(in srgb, currentColor 10%, transparent); padding: .1em .35em; border-radius: 4px; }
+pre { background: color-mix(in srgb, currentColor 8%, transparent); padding: 14px; border-radius: 8px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 6px 10px; border: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Amber Loom</h1>
+<p>Amber Loom is a small tool built in Rust for one job: Log Scanner. Results go through JSON Report Exporter, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests.</p>
+<p><strong>Works on:</strong> Linux only. <strong>Edition:</strong> Python, native desktop window (tkinter).</p>
+<h2>What it does</h2>
+<table>
+<tr><th>Part</th><th>Choice</th><th>What it does</th></tr>
+<tr><td>Job</td><td>Log Scanner</td><td>Parse files for ERROR and WARN lines</td></tr>
+<tr><td>Output</td><td>JSON Report Exporter</td><td>Emit structured execution summaries</td></tr>
+<tr><td>Look</td><td>Monospace</td><td>Everything in a typewriter face</td></tr>
+<tr><td>Theme</td><td>Ice Console</td><td>Accent colour #53CCF8</td></tr>
+</table>
+<h2>Use</h2>
+<p>You need <a href="https://www.python.org/downloads/">Python</a> 3.9 or newer with tkinter, which is included in the standard installers for Windows and macOS. On Linux install it with <code>sudo apt install python3-tk</code>. Nothing else is needed. In this folder:</p>
+<pre><code>python3 main.py</code></pre>
+<p>A window opens. Pick a folder (or press &quot;Use a demo folder&quot;), press Preview to see what would happen, then press Apply to make the changes. Nothing changes before you press Apply.</p>
+<p>For the terminal:</p>
+<pre><code>python3 main.py ./some-folder            # preview, changes nothing
+python3 main.py --apply ./some-folder    # carry out the changes</code></pre>
+<p>Run <code>python3 main.py --help</code> for every option.</p>
+<h2>Development</h2>
+<pre><code>python3 -m unittest discover -s tests
+python3 main.py --smoke</code></pre>
+<h2>License</h2>
+<p>MIT, see <a href="../LICENSE">LICENSE</a>.</p>
+</main>
+</body>
+</html>
